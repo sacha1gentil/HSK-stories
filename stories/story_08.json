@@ -1,0 +1,3952 @@
+{
+  "id": 8,
+  "icon": "phone-off",
+  "accent": "#0d9488",
+  "title": {
+    "zh": "忘带手机的一天",
+    "pinyin": "Wàng dài shǒujī de yī tiān",
+    "fr": "Une journée sans téléphone portable"
+  },
+  "estimated_duration_minutes": 3.5,
+  "full_text_zh": "今天早上，因为起床有点儿晚，我很快吃完早饭就出门上班去了。走到地铁站的时候，我想看一下时间，突然发现自己把手机忘在家里桌子上了！当时我心里有点儿不安，因为平时我习惯用手机看时间、坐车和发短信。我想回家去拿，但是已经八点半了，回去拿的话一定会晚，我只好继续坐地铁去公司。不过，我的钱包里还有一些现金和车票，所以买面包和坐车都没有问题。在地铁上，因为没有手机看，我看了一下身边的人：差不多所有人手里都拿着手机，低着头。中午，我和同事去公司旁边的饭馆吃午饭。平时我们两个人一边吃一边看手机，但是今天我们说了许多工作和生活的事情，心里觉得特别开心。同事也笑着说，好久没这样开心地说话了。午饭以后，还有一点时间，我就去一家安静的店里喝了一杯咖啡，看了一会儿杂志。因为没有手机的声音，我第一次注意到外边的绿树和花那么好看，心情也很舒服。下午在办公室，我用电脑认真工作，很快就完成了任务。晚上回到家，我拿起手机一看，原来朋友给我发了两条短信，问我为什么联系不上我。我马上给他回了电话，笑着告诉他今天的事情。其实，虽然没带手机有时会有点儿麻烦，但是这一天也让我发现了身边的许多好处。我决定以后周末少看手机，多跟家人和朋友在一起。原来没有手机的一天也可以过得这么有意思！",
+  "translation_fr": "Ce matin, comme je me suis levé un peu tard, j'ai vite fini mon petit-déjeuner et je suis parti travailler. En arrivant à la station de métro, j'ai voulu regarder l'heure et j'ai soudain découvert que j'avais oublié mon téléphone portable sur la table chez moi ! Sur le moment, je me suis senti un peu inquiet, parce que d'habitude j'ai l'habitude d'utiliser mon téléphone pour regarder l'heure, prendre les transports et envoyer des messages.\n\nJe voulais rentrer le chercher, mais il était déjà huit heures et demie : si je rentrais, j'allais sûrement être en retard, alors j'ai dû continuer à prendre le métro pour aller à l'entreprise. Heureusement, j'avais encore un peu d'argent liquide et un ticket de transport dans mon portefeuille, donc acheter du pain et prendre les transports ne posait aucun problème.\n\nDans le métro, comme je n'avais pas de téléphone à regarder, j'ai regardé les gens autour de moi : presque tout le monde tenait son téléphone à la main et baissait la tête. À midi, je suis allé déjeuner avec un collègue dans un restaurant à côté de l'entreprise. D'habitude, nous regardons tous les deux nos téléphones en mangeant, mais aujourd'hui nous avons beaucoup discuté de notre travail et de la vie, et je me suis senti particulièrement joyeux. Mon collègue m'a aussi dit en souriant que cela faisait longtemps que nous n'avions pas parlé avec autant de joie.\n\nAprès le déjeuner, il restait encore un peu de temps, alors je suis allé dans un café calme pour boire une tasse de café et lire un magazine. Sans le bruit des messages sur le téléphone, j'ai remarqué pour la première fois que les arbres verts et les fleurs dehors étaient si beaux, et j'avais le cœur très tranquille.\n\nL'après-midi au bureau, j'ai travaillé sérieusement sur mon ordinateur et j'ai fini toutes mes tâches très vite. Quand je suis rentré chez moi le soir et que j'ai pris mon téléphone sur la table, j'ai vu que mon ami m'avait envoyé deux messages pour me demander pourquoi il n'avait pas réussi à me joindre. Je l'ai tout de suite rappelé et je lui ai raconté mon histoire du jour.\n\nEn réalité, même si ne pas apporter de téléphone entraîne parfois un petit peu de gêne, passer une journée sans téléphone m'a permis de découvrir bien des belles choses autour de moi. J'ai décidé qu'à l'avenir, le week-end, j'utiliserais moins mon téléphone pour passer plus de temps avec mes amis et ma famille. Il s'avère qu'une journée sans téléphone peut aussi être aussi intéressante !",
+  "stats": {
+    "total_characters": 476,
+    "total_word_tokens": 327,
+    "hsk1_tokens": 234,
+    "hsk2_tokens": 78,
+    "hsk3_tokens": 15,
+    "hsk1_pct": 71.6,
+    "hsk2_pct": 23.9,
+    "hsk3_pct": 4.6,
+    "unique_words": 173,
+    "unique_hsk1": 101,
+    "unique_hsk2": 57,
+    "unique_hsk3": 15,
+    "hsk3_words_used": [
+      "不安",
+      "久",
+      "任务",
+      "其实",
+      "决定",
+      "只好",
+      "咖啡",
+      "把",
+      "杂志",
+      "注意",
+      "现金",
+      "突然",
+      "继续",
+      "联系",
+      "麻烦"
+    ],
+    "out_of_vocab_tokens": 0
+  },
+  "words": [
+    {
+      "word": "今天",
+      "pinyin": "jīntiān",
+      "meaning": "aujourd'hui",
+      "hsk": 1
+    },
+    {
+      "word": "早上",
+      "pinyin": "zǎoshang",
+      "meaning": "matin",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "因为",
+      "pinyin": "yīnwèi",
+      "meaning": "parce que",
+      "hsk": 2
+    },
+    {
+      "word": "起床",
+      "pinyin": "qǐchuáng",
+      "meaning": "se lever",
+      "hsk": 1
+    },
+    {
+      "word": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "meaning": "un peu",
+      "hsk": 2
+    },
+    {
+      "word": "晚",
+      "pinyin": "wǎn",
+      "meaning": "tard",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "meaning": "très",
+      "hsk": 1
+    },
+    {
+      "word": "快",
+      "pinyin": "kuài",
+      "meaning": "vite",
+      "hsk": 1
+    },
+    {
+      "word": "吃",
+      "pinyin": "chī",
+      "meaning": "manger",
+      "hsk": 1
+    },
+    {
+      "word": "完",
+      "pinyin": "wán",
+      "meaning": "finir",
+      "hsk": 2
+    },
+    {
+      "word": "早饭",
+      "pinyin": "zǎofàn",
+      "meaning": "petit-déjeuner",
+      "hsk": 1
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "meaning": "aussitôt",
+      "hsk": 1
+    },
+    {
+      "word": "出门",
+      "pinyin": "chūmén",
+      "meaning": "sortir",
+      "hsk": 2
+    },
+    {
+      "word": "上班",
+      "pinyin": "shàngbān",
+      "meaning": "aller travailler",
+      "hsk": 1
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "meaning": "aller",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "走",
+      "pinyin": "zǒu",
+      "meaning": "marcher",
+      "hsk": 1
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "meaning": "arriver à",
+      "hsk": 1
+    },
+    {
+      "word": "地铁站",
+      "pinyin": "dìtiězhàn",
+      "meaning": "station de métro",
+      "hsk": 2
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "时候",
+      "pinyin": "shíhou",
+      "meaning": "moment",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "想",
+      "pinyin": "xiǎng",
+      "meaning": "vouloir",
+      "hsk": 1
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "regarder",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "un",
+      "hsk": 1
+    },
+    {
+      "word": "下",
+      "pinyin": "xià",
+      "meaning": "coup d'œil",
+      "hsk": 1
+    },
+    {
+      "word": "时间",
+      "pinyin": "shíjiān",
+      "meaning": "l'heure",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "突然",
+      "pinyin": "tūrán",
+      "meaning": "soudainement",
+      "hsk": 3
+    },
+    {
+      "word": "发现",
+      "pinyin": "fāxiàn",
+      "meaning": "découvrir",
+      "hsk": 2
+    },
+    {
+      "word": "自己",
+      "pinyin": "zìjǐ",
+      "meaning": "moi-même",
+      "hsk": 2
+    },
+    {
+      "word": "把",
+      "pinyin": "bǎ",
+      "meaning": "préposition d'objet",
+      "hsk": 3
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone portable",
+      "hsk": 1
+    },
+    {
+      "word": "忘",
+      "pinyin": "wàng",
+      "meaning": "oublier",
+      "hsk": 1
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "meaning": "à, sur",
+      "hsk": 1
+    },
+    {
+      "word": "家里",
+      "pinyin": "jiālǐ",
+      "meaning": "la maison",
+      "hsk": 1
+    },
+    {
+      "word": "桌子",
+      "pinyin": "zhuōzi",
+      "meaning": "table",
+      "hsk": 1
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "meaning": "sur",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "！",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "当时",
+      "pinyin": "dāngshí",
+      "meaning": "sur le moment",
+      "hsk": 2
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "心里",
+      "pinyin": "xīnli",
+      "meaning": "dans le cœur",
+      "hsk": 2
+    },
+    {
+      "word": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "meaning": "un peu",
+      "hsk": 2
+    },
+    {
+      "word": "不安",
+      "pinyin": "bùān",
+      "meaning": "inquiet",
+      "hsk": 3
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "因为",
+      "pinyin": "yīnwèi",
+      "meaning": "parce que",
+      "hsk": 2
+    },
+    {
+      "word": "平时",
+      "pinyin": "píngshí",
+      "meaning": "d'habitude",
+      "hsk": 2
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "习惯",
+      "pinyin": "xíguàn",
+      "meaning": "avoir l'habitude de",
+      "hsk": 2
+    },
+    {
+      "word": "用",
+      "pinyin": "yòng",
+      "meaning": "utiliser",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "regarder",
+      "hsk": 1
+    },
+    {
+      "word": "时间",
+      "pinyin": "shíjiān",
+      "meaning": "l'heure",
+      "hsk": 1
+    },
+    {
+      "word": "、",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "坐",
+      "pinyin": "zuò",
+      "meaning": "prendre",
+      "hsk": 1
+    },
+    {
+      "word": "车",
+      "pinyin": "chē",
+      "meaning": "les transports",
+      "hsk": 1
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "meaning": "et",
+      "hsk": 1
+    },
+    {
+      "word": "发",
+      "pinyin": "fā",
+      "meaning": "envoyer",
+      "hsk": 2
+    },
+    {
+      "word": "短信",
+      "pinyin": "duǎnxìn",
+      "meaning": "messages",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "想",
+      "pinyin": "xiǎng",
+      "meaning": "vouloir",
+      "hsk": 1
+    },
+    {
+      "word": "回家",
+      "pinyin": "huíjiā",
+      "meaning": "rentrer",
+      "hsk": 1
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "meaning": "aller",
+      "hsk": 1
+    },
+    {
+      "word": "拿",
+      "pinyin": "ná",
+      "meaning": "prendre",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "但是",
+      "pinyin": "dànshì",
+      "meaning": "mais",
+      "hsk": 2
+    },
+    {
+      "word": "已经",
+      "pinyin": "yǐjīng",
+      "meaning": "déjà",
+      "hsk": 2
+    },
+    {
+      "word": "八",
+      "pinyin": "bā",
+      "meaning": "huit",
+      "hsk": 1
+    },
+    {
+      "word": "点",
+      "pinyin": "diǎn",
+      "meaning": "heures",
+      "hsk": 1
+    },
+    {
+      "word": "半",
+      "pinyin": "bàn",
+      "meaning": "et demie",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "changement d'état",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "回",
+      "pinyin": "huí",
+      "meaning": "retourner",
+      "hsk": 1
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "meaning": "aller",
+      "hsk": 1
+    },
+    {
+      "word": "拿",
+      "pinyin": "ná",
+      "meaning": "chercher",
+      "hsk": 1
+    },
+    {
+      "word": "的话",
+      "pinyin": "dehuà",
+      "meaning": "si",
+      "hsk": 2
+    },
+    {
+      "word": "一定",
+      "pinyin": "yīdìng",
+      "meaning": "sûrement",
+      "hsk": 2
+    },
+    {
+      "word": "会",
+      "pinyin": "huì",
+      "meaning": "aller (futur)",
+      "hsk": 1
+    },
+    {
+      "word": "晚",
+      "pinyin": "wǎn",
+      "meaning": "en retard",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "只好",
+      "pinyin": "zhǐhǎo",
+      "meaning": "n'avoir d'autre choix que",
+      "hsk": 3
+    },
+    {
+      "word": "继续",
+      "pinyin": "jìxù",
+      "meaning": "continuer à",
+      "hsk": 3
+    },
+    {
+      "word": "坐",
+      "pinyin": "zuò",
+      "meaning": "prendre",
+      "hsk": 1
+    },
+    {
+      "word": "地铁",
+      "pinyin": "dìtiě",
+      "meaning": "métro",
+      "hsk": 2
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "meaning": "aller à",
+      "hsk": 1
+    },
+    {
+      "word": "公司",
+      "pinyin": "gōngsī",
+      "meaning": "l'entreprise",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "不过",
+      "pinyin": "bùguò",
+      "meaning": "cependant",
+      "hsk": 2
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "mon",
+      "hsk": 1
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "钱包",
+      "pinyin": "qiánbāo",
+      "meaning": "portefeuille",
+      "hsk": 1
+    },
+    {
+      "word": "里",
+      "pinyin": "lǐ",
+      "meaning": "dans",
+      "hsk": 1
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "meaning": "encore",
+      "hsk": 1
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "meaning": "il y a",
+      "hsk": 1
+    },
+    {
+      "word": "一些",
+      "pinyin": "yīxiē",
+      "meaning": "un peu de",
+      "hsk": 1
+    },
+    {
+      "word": "现金",
+      "pinyin": "xiànjīn",
+      "meaning": "argent liquide",
+      "hsk": 3
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "meaning": "et",
+      "hsk": 1
+    },
+    {
+      "word": "车票",
+      "pinyin": "chēpiào",
+      "meaning": "ticket de transport",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "所以",
+      "pinyin": "suǒyǐ",
+      "meaning": "donc",
+      "hsk": 2
+    },
+    {
+      "word": "买",
+      "pinyin": "mǎi",
+      "meaning": "acheter",
+      "hsk": 1
+    },
+    {
+      "word": "面包",
+      "pinyin": "miànbāo",
+      "meaning": "pain",
+      "hsk": 1
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "meaning": "et",
+      "hsk": 1
+    },
+    {
+      "word": "坐",
+      "pinyin": "zuò",
+      "meaning": "prendre",
+      "hsk": 1
+    },
+    {
+      "word": "车",
+      "pinyin": "chē",
+      "meaning": "les transports",
+      "hsk": 1
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "meaning": "tout",
+      "hsk": 1
+    },
+    {
+      "word": "没有",
+      "pinyin": "méiyǒu",
+      "meaning": "ne pas avoir de",
+      "hsk": 1
+    },
+    {
+      "word": "问题",
+      "pinyin": "wèntí",
+      "meaning": "problème",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "meaning": "dans",
+      "hsk": 1
+    },
+    {
+      "word": "地铁",
+      "pinyin": "dìtiě",
+      "meaning": "métro",
+      "hsk": 2
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "meaning": "à bord de",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "因为",
+      "pinyin": "yīnwèi",
+      "meaning": "parce que",
+      "hsk": 2
+    },
+    {
+      "word": "没有",
+      "pinyin": "méiyǒu",
+      "meaning": "ne pas avoir",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "à regarder",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "regarder",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "un",
+      "hsk": 1
+    },
+    {
+      "word": "下",
+      "pinyin": "xià",
+      "meaning": "coup d'œil",
+      "hsk": 1
+    },
+    {
+      "word": "身边",
+      "pinyin": "shēnbiān",
+      "meaning": "autour de moi",
+      "hsk": 2
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "meaning": "gens",
+      "hsk": 1
+    },
+    {
+      "word": "：",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "差不多",
+      "pinyin": "chàbuduō",
+      "meaning": "presque",
+      "hsk": 2
+    },
+    {
+      "word": "所有",
+      "pinyin": "suǒyǒu",
+      "meaning": "tous les",
+      "hsk": 2
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "meaning": "gens",
+      "hsk": 1
+    },
+    {
+      "word": "手",
+      "pinyin": "shǒu",
+      "meaning": "main",
+      "hsk": 1
+    },
+    {
+      "word": "里",
+      "pinyin": "lǐ",
+      "meaning": "dans",
+      "hsk": 1
+    },
+    {
+      "word": "都",
+      "pinyin": "dōu",
+      "meaning": "tous",
+      "hsk": 1
+    },
+    {
+      "word": "拿",
+      "pinyin": "ná",
+      "meaning": "tenir",
+      "hsk": 1
+    },
+    {
+      "word": "着",
+      "pinyin": "zhe",
+      "meaning": "particule de continuité",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "低",
+      "pinyin": "dī",
+      "meaning": "baisser",
+      "hsk": 2
+    },
+    {
+      "word": "着",
+      "pinyin": "zhe",
+      "meaning": "particule de continuité",
+      "hsk": 1
+    },
+    {
+      "word": "头",
+      "pinyin": "tóu",
+      "meaning": "tête",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "中午",
+      "pinyin": "zhōngwǔ",
+      "meaning": "midi",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "meaning": "avec",
+      "hsk": 1
+    },
+    {
+      "word": "同事",
+      "pinyin": "tóngshì",
+      "meaning": "collègue",
+      "hsk": 2
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "meaning": "aller",
+      "hsk": 1
+    },
+    {
+      "word": "公司",
+      "pinyin": "gōngsī",
+      "meaning": "entreprise",
+      "hsk": 2
+    },
+    {
+      "word": "旁边",
+      "pinyin": "pángbiān",
+      "meaning": "à côté de",
+      "hsk": 1
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "饭馆",
+      "pinyin": "fànguǎn",
+      "meaning": "restaurant",
+      "hsk": 2
+    },
+    {
+      "word": "吃",
+      "pinyin": "chī",
+      "meaning": "manger",
+      "hsk": 1
+    },
+    {
+      "word": "午饭",
+      "pinyin": "wǔfàn",
+      "meaning": "déjeuner",
+      "hsk": 1
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "平时",
+      "pinyin": "píngshí",
+      "meaning": "d'habitude",
+      "hsk": 2
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒmen",
+      "meaning": "nous",
+      "hsk": 1
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "meaning": "deux",
+      "hsk": 1
+    },
+    {
+      "word": "个",
+      "pinyin": "gè",
+      "meaning": "classificateur",
+      "hsk": 1
+    },
+    {
+      "word": "人",
+      "pinyin": "rén",
+      "meaning": "personnes",
+      "hsk": 1
+    },
+    {
+      "word": "一边",
+      "pinyin": "yībiān",
+      "meaning": "tout en",
+      "hsk": 1
+    },
+    {
+      "word": "吃",
+      "pinyin": "chī",
+      "meaning": "manger",
+      "hsk": 1
+    },
+    {
+      "word": "一边",
+      "pinyin": "yībiān",
+      "meaning": "tout en",
+      "hsk": 1
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "regarder",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "但是",
+      "pinyin": "dànshì",
+      "meaning": "mais",
+      "hsk": 2
+    },
+    {
+      "word": "今天",
+      "pinyin": "jīntiān",
+      "meaning": "aujourd'hui",
+      "hsk": 1
+    },
+    {
+      "word": "我们",
+      "pinyin": "wǒmen",
+      "meaning": "nous",
+      "hsk": 1
+    },
+    {
+      "word": "说",
+      "pinyin": "shuō",
+      "meaning": "parler",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "许多",
+      "pinyin": "xǔduō",
+      "meaning": "beaucoup de",
+      "hsk": 2
+    },
+    {
+      "word": "工作",
+      "pinyin": "gōngzuò",
+      "meaning": "travail",
+      "hsk": 1
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "meaning": "et",
+      "hsk": 1
+    },
+    {
+      "word": "生活",
+      "pinyin": "shēnghuó",
+      "meaning": "vie",
+      "hsk": 2
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "事情",
+      "pinyin": "shìqing",
+      "meaning": "choses",
+      "hsk": 2
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "心里",
+      "pinyin": "xīnli",
+      "meaning": "dans le cœur",
+      "hsk": 2
+    },
+    {
+      "word": "觉得",
+      "pinyin": "juéde",
+      "meaning": "se sentir",
+      "hsk": 1
+    },
+    {
+      "word": "特别",
+      "pinyin": "tèbié",
+      "meaning": "particulièrement",
+      "hsk": 2
+    },
+    {
+      "word": "开心",
+      "pinyin": "kāixīn",
+      "meaning": "joyeux",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "同事",
+      "pinyin": "tóngshì",
+      "meaning": "collègue",
+      "hsk": 2
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "meaning": "aussi",
+      "hsk": 1
+    },
+    {
+      "word": "笑",
+      "pinyin": "xiào",
+      "meaning": "sourire",
+      "hsk": 1
+    },
+    {
+      "word": "着",
+      "pinyin": "zhe",
+      "meaning": "particule de continuité",
+      "hsk": 1
+    },
+    {
+      "word": "说",
+      "pinyin": "shuō",
+      "meaning": "dire",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "好",
+      "pinyin": "hǎo",
+      "meaning": "bien",
+      "hsk": 1
+    },
+    {
+      "word": "久",
+      "pinyin": "jiǔ",
+      "meaning": "longtemps",
+      "hsk": 3
+    },
+    {
+      "word": "没",
+      "pinyin": "méi",
+      "meaning": "ne pas",
+      "hsk": 1
+    },
+    {
+      "word": "这样",
+      "pinyin": "zhèyàng",
+      "meaning": "ainsi",
+      "hsk": 2
+    },
+    {
+      "word": "开心",
+      "pinyin": "kāixīn",
+      "meaning": "joyeusement",
+      "hsk": 2
+    },
+    {
+      "word": "地",
+      "pinyin": "de",
+      "meaning": "particule adverbiale",
+      "hsk": 1
+    },
+    {
+      "word": "说话",
+      "pinyin": "shuōhuà",
+      "meaning": "parler",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "changement d'état",
+      "hsk": 1
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "午饭",
+      "pinyin": "wǔfàn",
+      "meaning": "déjeuner",
+      "hsk": 1
+    },
+    {
+      "word": "以后",
+      "pinyin": "yǐhòu",
+      "meaning": "après",
+      "hsk": 2
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "还",
+      "pinyin": "hái",
+      "meaning": "encore",
+      "hsk": 1
+    },
+    {
+      "word": "有",
+      "pinyin": "yǒu",
+      "meaning": "avoir",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "un",
+      "hsk": 1
+    },
+    {
+      "word": "点",
+      "pinyin": "diǎn",
+      "meaning": "peu",
+      "hsk": 1
+    },
+    {
+      "word": "时间",
+      "pinyin": "shíjiān",
+      "meaning": "temps",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "meaning": "alors",
+      "hsk": 1
+    },
+    {
+      "word": "去",
+      "pinyin": "qù",
+      "meaning": "aller dans",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "un",
+      "hsk": 1
+    },
+    {
+      "word": "家",
+      "pinyin": "jiā",
+      "meaning": "classificateur",
+      "hsk": 1
+    },
+    {
+      "word": "安静",
+      "pinyin": "ānjìng",
+      "meaning": "calme",
+      "hsk": 2
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "店",
+      "pinyin": "diàn",
+      "meaning": "café, boutique",
+      "hsk": 2
+    },
+    {
+      "word": "里",
+      "pinyin": "lǐ",
+      "meaning": "dans",
+      "hsk": 1
+    },
+    {
+      "word": "喝",
+      "pinyin": "hē",
+      "meaning": "boire",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "une",
+      "hsk": 1
+    },
+    {
+      "word": "杯",
+      "pinyin": "bēi",
+      "meaning": "tasse",
+      "hsk": 1
+    },
+    {
+      "word": "咖啡",
+      "pinyin": "kāfēi",
+      "meaning": "café",
+      "hsk": 3
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "lire",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "一会儿",
+      "pinyin": "yīhuìr",
+      "meaning": "un moment",
+      "hsk": 1
+    },
+    {
+      "word": "杂志",
+      "pinyin": "zázhì",
+      "meaning": "magazine",
+      "hsk": 3
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "因为",
+      "pinyin": "yīnwèi",
+      "meaning": "parce que",
+      "hsk": 2
+    },
+    {
+      "word": "没有",
+      "pinyin": "méiyǒu",
+      "meaning": "ne pas avoir",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "声音",
+      "pinyin": "shēngyīn",
+      "meaning": "bruit",
+      "hsk": 2
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "第",
+      "pinyin": "dì",
+      "meaning": "préfixe ordinal",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "première",
+      "hsk": 1
+    },
+    {
+      "word": "次",
+      "pinyin": "cì",
+      "meaning": "fois",
+      "hsk": 1
+    },
+    {
+      "word": "注意",
+      "pinyin": "zhùyì",
+      "meaning": "remarquer",
+      "hsk": 3
+    },
+    {
+      "word": "到",
+      "pinyin": "dào",
+      "meaning": "complément de résultat",
+      "hsk": 1
+    },
+    {
+      "word": "外边",
+      "pinyin": "wàibian",
+      "meaning": "dehors",
+      "hsk": 1
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "绿",
+      "pinyin": "lǜ",
+      "meaning": "verts",
+      "hsk": 2
+    },
+    {
+      "word": "树",
+      "pinyin": "shù",
+      "meaning": "arbres",
+      "hsk": 1
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "meaning": "et",
+      "hsk": 1
+    },
+    {
+      "word": "花",
+      "pinyin": "huā",
+      "meaning": "fleurs",
+      "hsk": 1
+    },
+    {
+      "word": "那么",
+      "pinyin": "nàme",
+      "meaning": "si, tellement",
+      "hsk": 2
+    },
+    {
+      "word": "好看",
+      "pinyin": "hǎokàn",
+      "meaning": "jolis",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "心情",
+      "pinyin": "xīnqíng",
+      "meaning": "humeur",
+      "hsk": 2
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "meaning": "aussi",
+      "hsk": 1
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "meaning": "très",
+      "hsk": 1
+    },
+    {
+      "word": "舒服",
+      "pinyin": "shūfu",
+      "meaning": "paisible, agréable",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "下午",
+      "pinyin": "xiàwǔ",
+      "meaning": "après-midi",
+      "hsk": 1
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "meaning": "au",
+      "hsk": 1
+    },
+    {
+      "word": "办公室",
+      "pinyin": "bàngōngshì",
+      "meaning": "bureau",
+      "hsk": 2
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "用",
+      "pinyin": "yòng",
+      "meaning": "utiliser",
+      "hsk": 1
+    },
+    {
+      "word": "电脑",
+      "pinyin": "diànnǎo",
+      "meaning": "ordinateur",
+      "hsk": 1
+    },
+    {
+      "word": "认真",
+      "pinyin": "rènzhēn",
+      "meaning": "sérieusement",
+      "hsk": 1
+    },
+    {
+      "word": "工作",
+      "pinyin": "gōngzuò",
+      "meaning": "travailler",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "很",
+      "pinyin": "hěn",
+      "meaning": "très",
+      "hsk": 1
+    },
+    {
+      "word": "快",
+      "pinyin": "kuài",
+      "meaning": "vite",
+      "hsk": 1
+    },
+    {
+      "word": "就",
+      "pinyin": "jiù",
+      "meaning": "aussitôt",
+      "hsk": 1
+    },
+    {
+      "word": "完成",
+      "pinyin": "wánchéng",
+      "meaning": "terminer",
+      "hsk": 2
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "任务",
+      "pinyin": "rènwu",
+      "meaning": "tâches",
+      "hsk": 3
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "晚上",
+      "pinyin": "wǎnshang",
+      "meaning": "le soir",
+      "hsk": 1
+    },
+    {
+      "word": "回到",
+      "pinyin": "huídào",
+      "meaning": "rentrer à",
+      "hsk": 1
+    },
+    {
+      "word": "家",
+      "pinyin": "jiā",
+      "meaning": "la maison",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "拿",
+      "pinyin": "ná",
+      "meaning": "prendre",
+      "hsk": 1
+    },
+    {
+      "word": "起",
+      "pinyin": "qǐ",
+      "meaning": "en main (complément)",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "dès que",
+      "hsk": 1
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "regarder",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "原来",
+      "pinyin": "yuánlái",
+      "meaning": "il s'avère que",
+      "hsk": 2
+    },
+    {
+      "word": "朋友",
+      "pinyin": "péngyou",
+      "meaning": "ami",
+      "hsk": 1
+    },
+    {
+      "word": "给",
+      "pinyin": "gěi",
+      "meaning": "à",
+      "hsk": 1
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "moi",
+      "hsk": 1
+    },
+    {
+      "word": "发",
+      "pinyin": "fā",
+      "meaning": "envoyer",
+      "hsk": 2
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "两",
+      "pinyin": "liǎng",
+      "meaning": "deux",
+      "hsk": 1
+    },
+    {
+      "word": "条",
+      "pinyin": "tiáo",
+      "meaning": "classificateur",
+      "hsk": 2
+    },
+    {
+      "word": "短信",
+      "pinyin": "duǎnxìn",
+      "meaning": "messages",
+      "hsk": 2
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "问",
+      "pinyin": "wèn",
+      "meaning": "demander",
+      "hsk": 1
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "me",
+      "hsk": 1
+    },
+    {
+      "word": "为什么",
+      "pinyin": "wèishénme",
+      "meaning": "pourquoi",
+      "hsk": 2
+    },
+    {
+      "word": "联系",
+      "pinyin": "liánxì",
+      "meaning": "contacter",
+      "hsk": 3
+    },
+    {
+      "word": "不",
+      "pinyin": "bù",
+      "meaning": "ne... pas",
+      "hsk": 1
+    },
+    {
+      "word": "上",
+      "pinyin": "shàng",
+      "meaning": "réussir à joindre",
+      "hsk": 1
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "me",
+      "hsk": 1
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "马上",
+      "pinyin": "mǎshàng",
+      "meaning": "tout de suite",
+      "hsk": 1
+    },
+    {
+      "word": "给",
+      "pinyin": "gěi",
+      "meaning": "à",
+      "hsk": 1
+    },
+    {
+      "word": "他",
+      "pinyin": "tā",
+      "meaning": "lui",
+      "hsk": 1
+    },
+    {
+      "word": "回",
+      "pinyin": "huí",
+      "meaning": "rappeler",
+      "hsk": 1
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "电话",
+      "pinyin": "diànhuà",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "笑",
+      "pinyin": "xiào",
+      "meaning": "sourire",
+      "hsk": 1
+    },
+    {
+      "word": "着",
+      "pinyin": "zhe",
+      "meaning": "particule de continuité",
+      "hsk": 1
+    },
+    {
+      "word": "告诉",
+      "pinyin": "gàosu",
+      "meaning": "raconter",
+      "hsk": 1
+    },
+    {
+      "word": "他",
+      "pinyin": "tā",
+      "meaning": "lui",
+      "hsk": 1
+    },
+    {
+      "word": "今天",
+      "pinyin": "jīntiān",
+      "meaning": "aujourd'hui",
+      "hsk": 1
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "事情",
+      "pinyin": "shìqing",
+      "meaning": "histoire",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "其实",
+      "pinyin": "qíshí",
+      "meaning": "en réalité",
+      "hsk": 3
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "虽然",
+      "pinyin": "suīrán",
+      "meaning": "bien que",
+      "hsk": 2
+    },
+    {
+      "word": "没",
+      "pinyin": "méi",
+      "meaning": "ne pas",
+      "hsk": 1
+    },
+    {
+      "word": "带",
+      "pinyin": "dài",
+      "meaning": "apporter",
+      "hsk": 2
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "有时",
+      "pinyin": "yǒushí",
+      "meaning": "parfois",
+      "hsk": 1
+    },
+    {
+      "word": "会",
+      "pinyin": "huì",
+      "meaning": "pouvoir",
+      "hsk": 1
+    },
+    {
+      "word": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "meaning": "un peu",
+      "hsk": 2
+    },
+    {
+      "word": "麻烦",
+      "pinyin": "máfan",
+      "meaning": "gênant",
+      "hsk": 3
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "但是",
+      "pinyin": "dànshì",
+      "meaning": "mais",
+      "hsk": 2
+    },
+    {
+      "word": "这",
+      "pinyin": "zhè",
+      "meaning": "cette",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "une",
+      "hsk": 1
+    },
+    {
+      "word": "天",
+      "pinyin": "tiān",
+      "meaning": "journée",
+      "hsk": 1
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "meaning": "aussi",
+      "hsk": 1
+    },
+    {
+      "word": "让",
+      "pinyin": "ràng",
+      "meaning": "permettre à",
+      "hsk": 2
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "me",
+      "hsk": 1
+    },
+    {
+      "word": "发现",
+      "pinyin": "fāxiàn",
+      "meaning": "découvrir",
+      "hsk": 2
+    },
+    {
+      "word": "了",
+      "pinyin": "le",
+      "meaning": "particule d'accompli",
+      "hsk": 1
+    },
+    {
+      "word": "身边",
+      "pinyin": "shēnbiān",
+      "meaning": "autour de moi",
+      "hsk": 2
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "许多",
+      "pinyin": "xǔduō",
+      "meaning": "beaucoup de",
+      "hsk": 2
+    },
+    {
+      "word": "好处",
+      "pinyin": "hǎochu",
+      "meaning": "bonnes choses, avantages",
+      "hsk": 2
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "我",
+      "pinyin": "wǒ",
+      "meaning": "je",
+      "hsk": 1
+    },
+    {
+      "word": "决定",
+      "pinyin": "juédìng",
+      "meaning": "décider",
+      "hsk": 3
+    },
+    {
+      "word": "以后",
+      "pinyin": "yǐhòu",
+      "meaning": "à l'avenir",
+      "hsk": 2
+    },
+    {
+      "word": "周末",
+      "pinyin": "zhōumò",
+      "meaning": "week-end",
+      "hsk": 2
+    },
+    {
+      "word": "少",
+      "pinyin": "shǎo",
+      "meaning": "moins",
+      "hsk": 1
+    },
+    {
+      "word": "看",
+      "pinyin": "kàn",
+      "meaning": "regarder",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "，",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "多",
+      "pinyin": "duō",
+      "meaning": "plus",
+      "hsk": 1
+    },
+    {
+      "word": "跟",
+      "pinyin": "gēn",
+      "meaning": "avec",
+      "hsk": 1
+    },
+    {
+      "word": "家人",
+      "pinyin": "jiārén",
+      "meaning": "famille",
+      "hsk": 1
+    },
+    {
+      "word": "和",
+      "pinyin": "hé",
+      "meaning": "et",
+      "hsk": 1
+    },
+    {
+      "word": "朋友",
+      "pinyin": "péngyou",
+      "meaning": "amis",
+      "hsk": 1
+    },
+    {
+      "word": "在",
+      "pinyin": "zài",
+      "meaning": "être",
+      "hsk": 1
+    },
+    {
+      "word": "一起",
+      "pinyin": "yīqǐ",
+      "meaning": "ensemble",
+      "hsk": 1
+    },
+    {
+      "word": "。",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    },
+    {
+      "word": "原来",
+      "pinyin": "yuánlái",
+      "meaning": "il s'avère que",
+      "hsk": 2
+    },
+    {
+      "word": "没有",
+      "pinyin": "méiyǒu",
+      "meaning": "sans",
+      "hsk": 1
+    },
+    {
+      "word": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "téléphone",
+      "hsk": 1
+    },
+    {
+      "word": "的",
+      "pinyin": "de",
+      "meaning": "de",
+      "hsk": 1
+    },
+    {
+      "word": "一",
+      "pinyin": "yī",
+      "meaning": "une",
+      "hsk": 1
+    },
+    {
+      "word": "天",
+      "pinyin": "tiān",
+      "meaning": "journée",
+      "hsk": 1
+    },
+    {
+      "word": "也",
+      "pinyin": "yě",
+      "meaning": "aussi",
+      "hsk": 1
+    },
+    {
+      "word": "可以",
+      "pinyin": "kěyǐ",
+      "meaning": "pouvoir",
+      "hsk": 2
+    },
+    {
+      "word": "过",
+      "pinyin": "guò",
+      "meaning": "se passer",
+      "hsk": 1
+    },
+    {
+      "word": "得",
+      "pinyin": "de",
+      "meaning": "particule de degré",
+      "hsk": 2
+    },
+    {
+      "word": "这么",
+      "pinyin": "zhème",
+      "meaning": "tellement",
+      "hsk": 2
+    },
+    {
+      "word": "有意思",
+      "pinyin": "yǒuyìsi",
+      "meaning": "intéressant",
+      "hsk": 2
+    },
+    {
+      "word": "！",
+      "pinyin": "",
+      "meaning": "",
+      "hsk": null
+    }
+  ],
+  "audio": {
+    "file": "audio/story_08.mp3",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-10%",
+    "duration_sec": 118.56,
+    "word_timings": [
+      [
+        0,
+        0.106,
+        0.481
+      ],
+      [
+        1,
+        0.494,
+        1.036
+      ],
+      [
+        3,
+        1.328,
+        1.647
+      ],
+      [
+        4,
+        1.661,
+        2.036
+      ],
+      [
+        5,
+        2.064,
+        2.369
+      ],
+      [
+        6,
+        2.383,
+        2.703
+      ],
+      [
+        8,
+        3.022,
+        3.161
+      ],
+      [
+        9,
+        3.175,
+        3.397
+      ],
+      [
+        10,
+        3.397,
+        3.619
+      ],
+      [
+        11,
+        3.633,
+        3.814
+      ],
+      [
+        12,
+        3.814,
+        3.994
+      ],
+      [
+        13,
+        3.994,
+        4.508
+      ],
+      [
+        14,
+        4.606,
+        4.744
+      ],
+      [
+        15,
+        4.758,
+        5.092
+      ],
+      [
+        16,
+        5.106,
+        5.578
+      ],
+      [
+        17,
+        5.592,
+        5.772
+      ],
+      [
+        18,
+        5.772,
+        5.953
+      ],
+      [
+        20,
+        6.569,
+        6.736
+      ],
+      [
+        21,
+        6.736,
+        6.903
+      ],
+      [
+        22,
+        6.931,
+        7.5
+      ],
+      [
+        23,
+        7.5,
+        7.583
+      ],
+      [
+        24,
+        7.597,
+        8.125
+      ],
+      [
+        26,
+        8.333,
+        8.472
+      ],
+      [
+        27,
+        8.472,
+        8.667
+      ],
+      [
+        28,
+        8.667,
+        8.847
+      ],
+      [
+        29,
+        8.861,
+        9.0
+      ],
+      [
+        30,
+        9.0,
+        9.139
+      ],
+      [
+        31,
+        9.153,
+        9.667
+      ],
+      [
+        33,
+        10.056,
+        10.431
+      ],
+      [
+        34,
+        10.444,
+        11.028
+      ],
+      [
+        35,
+        11.139,
+        11.417
+      ],
+      [
+        36,
+        11.431,
+        11.583
+      ],
+      [
+        37,
+        11.597,
+        12.028
+      ],
+      [
+        38,
+        12.056,
+        12.264
+      ],
+      [
+        39,
+        12.264,
+        12.389
+      ],
+      [
+        40,
+        12.403,
+        12.736
+      ],
+      [
+        41,
+        12.75,
+        13.125
+      ],
+      [
+        42,
+        13.125,
+        13.389
+      ],
+      [
+        43,
+        13.389,
+        13.583
+      ],
+      [
+        45,
+        14.194,
+        14.847
+      ],
+      [
+        46,
+        14.958,
+        15.097
+      ],
+      [
+        47,
+        15.111,
+        15.444
+      ],
+      [
+        48,
+        15.472,
+        15.792
+      ],
+      [
+        49,
+        15.806,
+        16.264
+      ],
+      [
+        51,
+        16.667,
+        16.944
+      ],
+      [
+        52,
+        16.958,
+        17.431
+      ],
+      [
+        53,
+        17.458,
+        17.583
+      ],
+      [
+        54,
+        17.597,
+        18.014
+      ],
+      [
+        55,
+        18.014,
+        18.167
+      ],
+      [
+        56,
+        18.181,
+        18.597
+      ],
+      [
+        57,
+        18.625,
+        18.819
+      ],
+      [
+        58,
+        18.819,
+        19.347
+      ],
+      [
+        60,
+        19.569,
+        19.882
+      ],
+      [
+        61,
+        19.882,
+        20.194
+      ],
+      [
+        62,
+        20.306,
+        20.486
+      ],
+      [
+        63,
+        20.5,
+        20.681
+      ],
+      [
+        64,
+        20.681,
+        21.222
+      ],
+      [
+        66,
+        21.847,
+        22.0
+      ],
+      [
+        67,
+        22.0,
+        22.194
+      ],
+      [
+        68,
+        22.208,
+        22.583
+      ],
+      [
+        69,
+        22.597,
+        22.778
+      ],
+      [
+        70,
+        22.778,
+        23.083
+      ],
+      [
+        72,
+        23.403,
+        23.694
+      ],
+      [
+        73,
+        23.708,
+        23.986
+      ],
+      [
+        74,
+        24.014,
+        24.231
+      ],
+      [
+        75,
+        24.231,
+        24.449
+      ],
+      [
+        76,
+        24.449,
+        24.667
+      ],
+      [
+        77,
+        24.667,
+        24.889
+      ],
+      [
+        79,
+        25.236,
+        25.403
+      ],
+      [
+        80,
+        25.403,
+        25.569
+      ],
+      [
+        81,
+        25.583,
+        25.736
+      ],
+      [
+        82,
+        25.75,
+        26.111
+      ],
+      [
+        83,
+        26.139,
+        26.458
+      ],
+      [
+        84,
+        26.472,
+        26.681
+      ],
+      [
+        85,
+        26.681,
+        26.986
+      ],
+      [
+        87,
+        27.319,
+        27.458
+      ],
+      [
+        88,
+        27.472,
+        27.903
+      ],
+      [
+        89,
+        27.931,
+        28.333
+      ],
+      [
+        90,
+        28.347,
+        28.528
+      ],
+      [
+        91,
+        28.542,
+        28.903
+      ],
+      [
+        92,
+        28.931,
+        29.056
+      ],
+      [
+        93,
+        29.069,
+        29.597
+      ],
+      [
+        95,
+        30.222,
+        30.681
+      ],
+      [
+        97,
+        31.028,
+        31.181
+      ],
+      [
+        98,
+        31.181,
+        31.278
+      ],
+      [
+        99,
+        31.292,
+        31.792
+      ],
+      [
+        100,
+        31.792,
+        32.111
+      ],
+      [
+        101,
+        32.222,
+        32.361
+      ],
+      [
+        102,
+        32.361,
+        32.5
+      ],
+      [
+        103,
+        32.514,
+        32.806
+      ],
+      [
+        104,
+        32.819,
+        33.292
+      ],
+      [
+        105,
+        33.319,
+        33.444
+      ],
+      [
+        106,
+        33.458,
+        34.014
+      ],
+      [
+        108,
+        34.417,
+        34.972
+      ],
+      [
+        109,
+        35.083,
+        35.264
+      ],
+      [
+        110,
+        35.264,
+        35.625
+      ],
+      [
+        111,
+        35.653,
+        35.778
+      ],
+      [
+        112,
+        35.792,
+        36.076
+      ],
+      [
+        113,
+        36.076,
+        36.361
+      ],
+      [
+        114,
+        36.472,
+        36.653
+      ],
+      [
+        115,
+        36.667,
+        36.931
+      ],
+      [
+        116,
+        36.944,
+        37.486
+      ],
+      [
+        118,
+        38.111,
+        38.306
+      ],
+      [
+        119,
+        38.319,
+        38.829
+      ],
+      [
+        120,
+        38.829,
+        39.083
+      ],
+      [
+        122,
+        39.375,
+        39.653
+      ],
+      [
+        123,
+        39.667,
+        39.903
+      ],
+      [
+        124,
+        39.917,
+        40.333
+      ],
+      [
+        125,
+        40.333,
+        40.681
+      ],
+      [
+        127,
+        41.014,
+        41.153
+      ],
+      [
+        128,
+        41.153,
+        41.361
+      ],
+      [
+        129,
+        41.361,
+        41.431
+      ],
+      [
+        130,
+        41.444,
+        41.604
+      ],
+      [
+        131,
+        41.604,
+        41.764
+      ],
+      [
+        132,
+        41.792,
+        42.208
+      ],
+      [
+        133,
+        42.208,
+        42.347
+      ],
+      [
+        134,
+        42.347,
+        42.625
+      ],
+      [
+        136,
+        42.958,
+        43.458
+      ],
+      [
+        137,
+        43.486,
+        43.903
+      ],
+      [
+        138,
+        43.917,
+        44.125
+      ],
+      [
+        139,
+        44.125,
+        44.333
+      ],
+      [
+        140,
+        44.333,
+        44.528
+      ],
+      [
+        141,
+        44.556,
+        44.708
+      ],
+      [
+        142,
+        44.708,
+        44.875
+      ],
+      [
+        143,
+        44.875,
+        44.972
+      ],
+      [
+        144,
+        44.986,
+        45.542
+      ],
+      [
+        146,
+        45.792,
+        46.06
+      ],
+      [
+        147,
+        46.06,
+        46.329
+      ],
+      [
+        148,
+        46.329,
+        46.597
+      ],
+      [
+        150,
+        47.222,
+        47.75
+      ],
+      [
+        152,
+        48.097,
+        48.33
+      ],
+      [
+        153,
+        48.33,
+        48.562
+      ],
+      [
+        154,
+        48.562,
+        49.028
+      ],
+      [
+        155,
+        49.056,
+        49.222
+      ],
+      [
+        156,
+        49.236,
+        49.597
+      ],
+      [
+        157,
+        49.611,
+        50.028
+      ],
+      [
+        158,
+        50.028,
+        50.125
+      ],
+      [
+        159,
+        50.139,
+        50.528
+      ],
+      [
+        160,
+        50.556,
+        50.736
+      ],
+      [
+        161,
+        50.736,
+        51.25
+      ],
+      [
+        163,
+        51.875,
+        52.292
+      ],
+      [
+        164,
+        52.319,
+        52.542
+      ],
+      [
+        165,
+        52.556,
+        52.764
+      ],
+      [
+        166,
+        52.764,
+        52.875
+      ],
+      [
+        167,
+        52.875,
+        53.139
+      ],
+      [
+        168,
+        53.167,
+        53.528
+      ],
+      [
+        169,
+        53.528,
+        53.694
+      ],
+      [
+        170,
+        53.722,
+        54.014
+      ],
+      [
+        171,
+        54.028,
+        54.25
+      ],
+      [
+        172,
+        54.25,
+        54.819
+      ],
+      [
+        174,
+        55.264,
+        55.569
+      ],
+      [
+        175,
+        55.583,
+        56.222
+      ],
+      [
+        176,
+        56.333,
+        56.556
+      ],
+      [
+        177,
+        56.569,
+        56.778
+      ],
+      [
+        178,
+        56.778,
+        56.875
+      ],
+      [
+        179,
+        56.889,
+        57.319
+      ],
+      [
+        180,
+        57.347,
+        57.75
+      ],
+      [
+        181,
+        57.778,
+        57.917
+      ],
+      [
+        182,
+        57.931,
+        58.375
+      ],
+      [
+        183,
+        58.375,
+        58.472
+      ],
+      [
+        184,
+        58.486,
+        58.986
+      ],
+      [
+        186,
+        59.25,
+        59.708
+      ],
+      [
+        187,
+        59.722,
+        59.986
+      ],
+      [
+        188,
+        60.014,
+        60.417
+      ],
+      [
+        189,
+        60.431,
+        61.014
+      ],
+      [
+        191,
+        61.653,
+        62.028
+      ],
+      [
+        192,
+        62.042,
+        62.194
+      ],
+      [
+        193,
+        62.208,
+        62.486
+      ],
+      [
+        194,
+        62.486,
+        62.611
+      ],
+      [
+        195,
+        62.611,
+        62.986
+      ],
+      [
+        197,
+        63.278,
+        63.479
+      ],
+      [
+        198,
+        63.479,
+        63.681
+      ],
+      [
+        199,
+        63.694,
+        63.861
+      ],
+      [
+        200,
+        63.861,
+        64.069
+      ],
+      [
+        201,
+        64.097,
+        64.472
+      ],
+      [
+        202,
+        64.472,
+        64.569
+      ],
+      [
+        203,
+        64.583,
+        65.097
+      ],
+      [
+        204,
+        65.097,
+        65.278
+      ],
+      [
+        206,
+        65.889,
+        66.292
+      ],
+      [
+        207,
+        66.306,
+        66.819
+      ],
+      [
+        209,
+        67.056,
+        67.187
+      ],
+      [
+        210,
+        67.187,
+        67.319
+      ],
+      [
+        211,
+        67.333,
+        67.493
+      ],
+      [
+        212,
+        67.493,
+        67.653
+      ],
+      [
+        213,
+        67.667,
+        68.236
+      ],
+      [
+        215,
+        68.528,
+        68.653
+      ],
+      [
+        216,
+        68.667,
+        68.833
+      ],
+      [
+        217,
+        68.833,
+        68.972
+      ],
+      [
+        218,
+        68.986,
+        69.16
+      ],
+      [
+        219,
+        69.16,
+        69.333
+      ],
+      [
+        220,
+        69.361,
+        69.736
+      ],
+      [
+        221,
+        69.736,
+        69.833
+      ],
+      [
+        222,
+        69.847,
+        70.097
+      ],
+      [
+        223,
+        70.097,
+        70.361
+      ],
+      [
+        224,
+        70.472,
+        70.694
+      ],
+      [
+        225,
+        70.694,
+        70.764
+      ],
+      [
+        226,
+        70.778,
+        70.917
+      ],
+      [
+        227,
+        70.917,
+        71.069
+      ],
+      [
+        228,
+        71.083,
+        71.611
+      ],
+      [
+        230,
+        71.931,
+        72.153
+      ],
+      [
+        231,
+        72.153,
+        72.222
+      ],
+      [
+        232,
+        72.25,
+        72.514
+      ],
+      [
+        233,
+        72.528,
+        73.111
+      ],
+      [
+        235,
+        73.75,
+        74.056
+      ],
+      [
+        236,
+        74.069,
+        74.319
+      ],
+      [
+        237,
+        74.333,
+        74.736
+      ],
+      [
+        238,
+        74.736,
+        74.833
+      ],
+      [
+        239,
+        74.847,
+        75.375
+      ],
+      [
+        241,
+        75.694,
+        75.833
+      ],
+      [
+        242,
+        75.847,
+        76.0
+      ],
+      [
+        243,
+        76.0,
+        76.153
+      ],
+      [
+        244,
+        76.153,
+        76.361
+      ],
+      [
+        245,
+        76.375,
+        76.708
+      ],
+      [
+        246,
+        76.708,
+        77.042
+      ],
+      [
+        247,
+        77.139,
+        77.528
+      ],
+      [
+        248,
+        77.528,
+        77.625
+      ],
+      [
+        249,
+        77.639,
+        77.847
+      ],
+      [
+        250,
+        77.847,
+        78.056
+      ],
+      [
+        251,
+        78.083,
+        78.194
+      ],
+      [
+        252,
+        78.208,
+        78.444
+      ],
+      [
+        253,
+        78.472,
+        78.667
+      ],
+      [
+        254,
+        78.681,
+        79.194
+      ],
+      [
+        256,
+        79.542,
+        79.972
+      ],
+      [
+        257,
+        80.0,
+        80.153
+      ],
+      [
+        258,
+        80.153,
+        80.333
+      ],
+      [
+        259,
+        80.347,
+        80.944
+      ],
+      [
+        261,
+        81.583,
+        82.0
+      ],
+      [
+        262,
+        82.028,
+        82.167
+      ],
+      [
+        263,
+        82.181,
+        82.889
+      ],
+      [
+        265,
+        83.194,
+        83.333
+      ],
+      [
+        266,
+        83.333,
+        83.486
+      ],
+      [
+        267,
+        83.5,
+        83.861
+      ],
+      [
+        268,
+        83.889,
+        84.25
+      ],
+      [
+        269,
+        84.264,
+        84.778
+      ],
+      [
+        271,
+        85.069,
+        85.299
+      ],
+      [
+        272,
+        85.299,
+        85.528
+      ],
+      [
+        273,
+        85.542,
+        85.667
+      ],
+      [
+        274,
+        85.681,
+        86.042
+      ],
+      [
+        275,
+        86.042,
+        86.125
+      ],
+      [
+        276,
+        86.139,
+        86.583
+      ],
+      [
+        278,
+        87.222,
+        87.611
+      ],
+      [
+        279,
+        87.625,
+        87.972
+      ],
+      [
+        280,
+        87.972,
+        88.292
+      ],
+      [
+        282,
+        88.611,
+        88.736
+      ],
+      [
+        283,
+        88.75,
+        88.931
+      ],
+      [
+        284,
+        88.931,
+        89.069
+      ],
+      [
+        285,
+        89.083,
+        89.5
+      ],
+      [
+        286,
+        89.514,
+        89.639
+      ],
+      [
+        287,
+        89.639,
+        89.931
+      ],
+      [
+        289,
+        90.306,
+        90.583
+      ],
+      [
+        290,
+        90.597,
+        91.181
+      ],
+      [
+        291,
+        91.292,
+        91.431
+      ],
+      [
+        292,
+        91.431,
+        91.542
+      ],
+      [
+        293,
+        91.556,
+        91.736
+      ],
+      [
+        294,
+        91.736,
+        91.806
+      ],
+      [
+        295,
+        91.819,
+        92.014
+      ],
+      [
+        296,
+        92.014,
+        92.194
+      ],
+      [
+        297,
+        92.208,
+        92.778
+      ],
+      [
+        299,
+        93.181,
+        93.333
+      ],
+      [
+        300,
+        93.333,
+        93.444
+      ],
+      [
+        301,
+        93.472,
+        93.875
+      ],
+      [
+        302,
+        93.903,
+        94.208
+      ],
+      [
+        303,
+        94.222,
+        94.333
+      ],
+      [
+        304,
+        94.333,
+        94.611
+      ],
+      [
+        305,
+        94.611,
+        94.861
+      ],
+      [
+        307,
+        95.486,
+        95.625
+      ],
+      [
+        308,
+        95.639,
+        96.069
+      ],
+      [
+        309,
+        96.083,
+        96.208
+      ],
+      [
+        310,
+        96.208,
+        96.333
+      ],
+      [
+        311,
+        96.347,
+        96.528
+      ],
+      [
+        312,
+        96.528,
+        96.611
+      ],
+      [
+        313,
+        96.625,
+        97.153
+      ],
+      [
+        315,
+        97.542,
+        97.778
+      ],
+      [
+        316,
+        97.778,
+        97.875
+      ],
+      [
+        317,
+        97.889,
+        98.236
+      ],
+      [
+        318,
+        98.236,
+        98.583
+      ],
+      [
+        319,
+        98.694,
+        99.139
+      ],
+      [
+        320,
+        99.139,
+        99.222
+      ],
+      [
+        321,
+        99.236,
+        99.736
+      ],
+      [
+        323,
+        100.375,
+        101.0
+      ],
+      [
+        325,
+        101.361,
+        101.681
+      ],
+      [
+        326,
+        101.694,
+        101.861
+      ],
+      [
+        327,
+        101.861,
+        102.042
+      ],
+      [
+        328,
+        102.042,
+        102.625
+      ],
+      [
+        329,
+        102.722,
+        103.042
+      ],
+      [
+        330,
+        103.056,
+        103.194
+      ],
+      [
+        331,
+        103.208,
+        103.5
+      ],
+      [
+        332,
+        103.514,
+        104.056
+      ],
+      [
+        334,
+        104.514,
+        104.806
+      ],
+      [
+        335,
+        104.819,
+        104.972
+      ],
+      [
+        336,
+        104.972,
+        105.243
+      ],
+      [
+        337,
+        105.243,
+        105.514
+      ],
+      [
+        338,
+        105.611,
+        105.75
+      ],
+      [
+        339,
+        105.75,
+        105.917
+      ],
+      [
+        340,
+        105.931,
+        106.028
+      ],
+      [
+        341,
+        106.042,
+        106.431
+      ],
+      [
+        342,
+        106.431,
+        106.514
+      ],
+      [
+        343,
+        106.542,
+        106.931
+      ],
+      [
+        344,
+        106.931,
+        107.014
+      ],
+      [
+        345,
+        107.042,
+        107.417
+      ],
+      [
+        346,
+        107.431,
+        108.042
+      ],
+      [
+        348,
+        108.681,
+        108.833
+      ],
+      [
+        349,
+        108.847,
+        109.417
+      ],
+      [
+        350,
+        109.514,
+        109.819
+      ],
+      [
+        351,
+        109.833,
+        110.236
+      ],
+      [
+        352,
+        110.264,
+        110.472
+      ],
+      [
+        353,
+        110.472,
+        110.667
+      ],
+      [
+        354,
+        110.681,
+        111.236
+      ],
+      [
+        356,
+        111.556,
+        111.75
+      ],
+      [
+        357,
+        111.75,
+        111.944
+      ],
+      [
+        358,
+        111.958,
+        112.347
+      ],
+      [
+        359,
+        112.375,
+        112.486
+      ],
+      [
+        360,
+        112.5,
+        112.861
+      ],
+      [
+        361,
+        112.875,
+        113.069
+      ],
+      [
+        362,
+        113.069,
+        113.542
+      ],
+      [
+        364,
+        114.153,
+        114.486
+      ],
+      [
+        365,
+        114.514,
+        114.75
+      ],
+      [
+        366,
+        114.764,
+        115.153
+      ],
+      [
+        367,
+        115.153,
+        115.236
+      ],
+      [
+        368,
+        115.25,
+        115.549
+      ],
+      [
+        369,
+        115.549,
+        115.847
+      ],
+      [
+        370,
+        115.944,
+        116.097
+      ],
+      [
+        371,
+        116.097,
+        116.5
+      ],
+      [
+        372,
+        116.597,
+        116.778
+      ],
+      [
+        373,
+        116.778,
+        116.889
+      ],
+      [
+        374,
+        116.917,
+        117.167
+      ],
+      [
+        375,
+        117.181,
+        117.917
+      ]
+    ]
+  }
+}

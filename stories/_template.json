@@ -1,0 +1,18 @@
+{
+  "id": 11,
+  "icon": "book",
+  "accent": "#2563eb",
+  "title": {
+    "zh": "示例标题",
+    "pinyin": "Shìlì biāotí",
+    "fr": "Titre exemple en français"
+  },
+  "translation_fr": "Traduction complète en français de l'histoire.\n\nSéparez les paragraphes par deux retours à la ligne.",
+  "words": [
+    {"word": "今天", "pinyin": "jīntiān", "meaning": "aujourd'hui", "hsk": 1},
+    {"word": "天气", "pinyin": "tiānqì", "meaning": "temps, météo", "hsk": 1},
+    {"word": "很", "pinyin": "hěn", "meaning": "très", "hsk": 1},
+    {"word": "好", "pinyin": "hǎo", "meaning": "beau, bon", "hsk": 1},
+    {"word": "。", "pinyin": "", "meaning": "", "hsk": null}
+  ]
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Histoires HSK 2 — Lecteur chinois / français</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <div class="app-shell">
+    <!-- Barre supérieure persistante -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button type="button" class="brand-btn" id="brandHomeBtn" title="Retour à la page de garde">
+          <span class="brand-mark" aria-hidden="true">读</span>
+          <span class="brand-text">
+            <strong>Histoires HSK 2</strong>
+            <small>汉语故事集</small>
+          </span>
+        </button>
+
+        <div class="topbar-actions">
+          <button type="button" class="top-btn" id="vocabBtn" title="Ouvrir mes mots enregistrés">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span class="btn-label">Mes mots</span>
+            <span class="pill-count" id="savedWordsBadge">0</span>
+          </button>
+
+          <button type="button" class="top-btn" id="importBtn" title="Importer une histoire au format JSON">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <span class="btn-label">Importer (.json)</span>
+          </button>
+          <input type="file" id="importInput" accept=".json,application/json" hidden>
+
+          <button type="button" class="icon-only-btn" id="themeBtn" aria-label="Changer de thème" title="Basculer clair / sombre">
+            <svg id="themeIconSun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg id="themeIconMoon" class="hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- VUE 1 : PAGE DE GARDE (BIBLIOTHÈQUE D'ICÔNES) -->
+    <main id="coverView" class="cover-view">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="hero-kicker">Bibliothèque interactive · HSK 3.0</span>
+          <h1>Histoires de niveau HSK 2</h1>
+          <p class="hero-subtitle" id="coverSubtitle">
+            10 histoires · Vocabulaire HSK 1–2 avec 5 % de mots HSK 3 · ~3–4 min de lecture orale
+          </p>
+        </div>
+        <div class="hero-progress">
+          <div class="hero-progress-head">
+            <span>Progression de lecture</span>
+            <strong id="coverProgressText">0 / 10 lues</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" id="coverProgressBar">
+            <div class="progress-fill" id="coverProgressFill" style="width: 0%"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cover-toolbar" aria-label="Filtrer et rechercher les histoires">
+        <div class="filter-tabs" role="tablist" aria-label="Filtrer par statut">
+          <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">
+            Toutes <span class="tab-badge" id="countAll">10</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="unread" role="tab" aria-selected="false">
+            À lire <span class="tab-badge" id="countUnread">10</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="read" role="tab" aria-selected="false">
+            Lues <span class="tab-badge" id="countRead">0</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="favorites" role="tab" aria-selected="false">
+            Favoris <span class="tab-badge" id="countFavorites">0</span>
+          </button>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="searchInput" placeholder="Rechercher un titre ou un mot HSK 3..." aria-label="Rechercher une histoire">
+          <button type="button" class="search-clear hidden" id="searchClearBtn" aria-label="Effacer la recherche">&times;</button>
+        </div>
+      </section>
+
+      <section class="stories-grid" id="storiesGrid" aria-label="Liste des histoires"></section>
+
+      <div class="empty-state hidden" id="coverEmptyState">
+        <p>Aucune histoire ne correspond à ce filtre.</p>
+        <button type="button" class="btn-secondary" id="resetFilterBtn">Afficher toutes les histoires</button>
+      </div>
+    </main>
+
+    <!-- VUE 2 : LECTEUR D'HISTOIRE -->
+    <section id="readerView" class="reader-view hidden" aria-label="Lecteur d'histoire">
+      <div class="reader-header-card">
+        <div class="reader-nav-row">
+          <button type="button" class="btn-ghost" id="backToCoverBtn">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            Bibliothèque
+          </button>
+
+          <div class="reader-story-switcher">
+            <button type="button" class="btn-icon-sm" id="prevStoryBtn" title="Histoire précédente" aria-label="Histoire précédente">◀</button>
+            <span class="reader-index" id="readerIndex">#01 / 10</span>
+            <button type="button" class="btn-icon-sm" id="nextStoryBtn" title="Histoire suivante" aria-label="Histoire suivante">▶</button>
+          </div>
+
+          <div class="reader-head-actions">
+            <button type="button" class="btn-status" id="markReadBtn">
+              <span id="markReadIcon">○</span>
+              <span id="markReadLabel">Marquer comme lue</span>
+            </button>
+            <button type="button" class="btn-star" id="readerFavBtn" aria-label="Ajouter aux favoris" title="Favori">★</button>
+          </div>
+        </div>
+
+        <div class="reader-title-block">
+          <div class="reader-icon-badge" id="readerIconBadge" aria-hidden="true"></div>
+          <div>
+            <h2 class="reader-title-zh" id="readerTitleZh"></h2>
+            <p class="reader-title-pinyin" id="readerTitlePinyin"></p>
+            <p class="reader-title-fr" id="readerTitleFr"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barre d'outils du lecteur -->
+      <div class="reader-toolbar" role="toolbar" aria-label="Options de lecture">
+        <div class="toolbar-group">
+          <span class="toolbar-label">Pinyin</span>
+          <div class="segmented" role="group" aria-label="Affichage du pinyin">
+            <button type="button" class="seg-btn active" id="pinyinAllBtn" data-pinyin="all">Tout</button>
+            <button type="button" class="seg-btn" id="pinyinHsk3Btn" data-pinyin="hsk3">HSK 3</button>
+            <button type="button" class="seg-btn" id="pinyinNoneBtn" data-pinyin="none">Masqué</button>
+          </div>
+        </div>
+
+        <div class="toolbar-group">
+          <button type="button" class="tool-toggle active" id="hskColorsBtn" aria-pressed="true" title="Colorer les mots HSK 2 et HSK 3">
+            Couleurs HSK
+          </button>
+          <button type="button" class="tool-toggle" id="toggleTranslationBtn" aria-pressed="false" title="Afficher la traduction en français (T)">
+            Traduction FR
+          </button>
+        </div>
+
+        <div class="toolbar-group">
+          <span class="toolbar-label">Taille</span>
+          <div class="size-controls">
+            <button type="button" class="btn-icon-sm" id="fontDownBtn" aria-label="Réduire la taille du texte">A-</button>
+            <span class="size-val" id="fontSizeLabel">100%</span>
+            <button type="button" class="btn-icon-sm" id="fontUpBtn" aria-label="Agrandir la taille du texte">A+</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lecteur audio synchronisé (lecture accompagnée mot-à-mot) -->
+      <div class="audio-player-bar" id="audioPlayerBar" role="region" aria-label="Lecture audio synchronisée">
+        <div class="audio-controls-left">
+          <button type="button" class="btn-tts" id="ttsPlayBtn" title="Lire / Mettre en pause (Espace)">
+            <span id="ttsPlayIcon">▶</span>
+            <span id="ttsPlayLabel">Écouter</span>
+          </button>
+          <button type="button" class="btn-icon-sm" id="audioBackBtn" title="Reculer de 5 secondes" aria-label="Reculer de 5 secondes">-5s</button>
+          <button type="button" class="btn-icon-sm" id="audioFwdBtn" title="Avancer de 5 secondes" aria-label="Avancer de 5 secondes">+5s</button>
+          <button type="button" class="btn-icon-sm hidden" id="ttsStopBtn" title="Arrêter et revenir au début" aria-label="Arrêter la lecture audio">■</button>
+        </div>
+
+        <div class="audio-progress-wrap">
+          <span class="audio-time" id="audioCurrentTime">0:00</span>
+          <input type="range" id="audioScrub" class="audio-scrub" min="0" max="100" step="0.1" value="0" aria-label="Position dans l'audio">
+          <span class="audio-time" id="audioDuration">0:00</span>
+        </div>
+
+        <div class="audio-controls-right">
+          <select id="ttsRateSelect" class="rate-select" aria-label="Vitesse de lecture audio" title="Vitesse audio">
+            <option value="0.7">0.7×</option>
+            <option value="0.85">0.85×</option>
+            <option value="1" selected>1.0×</option>
+            <option value="1.15">1.15×</option>
+          </select>
+          <button type="button" class="tool-toggle active" id="autoScrollBtn" aria-pressed="true" title="Faire défiler automatiquement le texte pendant la lecture">
+            Suivre
+          </button>
+        </div>
+      </div>
+
+      <!-- Texte interactif -->
+      <article class="story-article" id="storyArticle">
+        <div class="story-hint">
+          Appuyez sur <strong>Espace</strong> (ou cliquez sur <strong>▶ Écouter</strong>) pour lire en même temps que la voix chinoise avec surlignage mot à mot. Cliquez sur un mot pour voir son sens ou lancer la lecture depuis ce passage.
+        </div>
+        <div class="story-content" id="storyContent"></div>
+      </article>
+
+      <!-- Traduction française dépliable -->
+      <section class="translation-panel hidden" id="translationPanel" aria-label="Traduction française">
+        <div class="panel-header">
+          <h3>Traduction en français</h3>
+          <button type="button" class="btn-ghost-sm" id="hideTranslationBtn">Masquer</button>
+        </div>
+        <div class="translation-body" id="translationContent"></div>
+      </section>
+
+      <!-- Statistiques et mots HSK 3 de l'histoire -->
+      <section class="story-footer-card" id="storyFooter" aria-label="Statistiques et vocabulaire HSK 3">
+        <div class="footer-stats-col">
+          <h3>Répartition HSK &amp; durée</h3>
+          <div class="dist-bar" aria-hidden="true">
+            <div class="dist-seg dist-1" id="distBar1" style="width: 70%"></div>
+            <div class="dist-seg dist-2" id="distBar2" style="width: 25%"></div>
+            <div class="dist-seg dist-3" id="distBar3" style="width: 5%"></div>
+          </div>
+          <div class="dist-legend" id="distLegend"></div>
+          <p class="stats-summary" id="storyStatsSummary"></p>
+        </div>
+
+        <div class="footer-hsk3-col">
+          <h3>Mots HSK 3 de cette histoire (5 %)</h3>
+          <div class="hsk3-grid" id="hsk3List"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Inspecteur de mot fixé en bas lors de la sélection -->
+    <aside class="word-inspector hidden" id="wordInspector" aria-live="polite" aria-label="Détails du mot sélectionné">
+      <div class="inspector-inner">
+        <div class="inspector-main">
+          <div class="inspector-word-wrap">
+            <span class="insp-hanzi" id="inspWord">喜欢</span>
+            <span class="insp-pinyin" id="inspPinyin">xǐhuan</span>
+            <span class="insp-hsk" id="inspHsk">HSK 1</span>
+          </div>
+          <p class="insp-meaning" id="inspMeaning">aimer</p>
+        </div>
+        <div class="inspector-actions">
+          <button type="button" class="btn-icon-sm" id="inspPrevBtn" title="Mot précédent (←)" aria-label="Mot précédent">←</button>
+          <button type="button" class="btn-icon-sm" id="inspNextBtn" title="Mot suivant (→)" aria-label="Mot suivant">→</button>
+          <button type="button" class="btn-secondary-sm" id="inspSpeakBtn" title="Écouter ce mot">🔊 Écouter</button>
+          <button type="button" class="btn-secondary-sm" id="inspPlayFromBtn" title="Lire l'histoire à partir de ce mot">▶ Lire d'ici</button>
+          <button type="button" class="btn-primary-sm" id="inspSaveBtn">+ Mes mots</button>
+          <button type="button" class="btn-icon-sm" id="inspCloseBtn" title="Fermer (Échap)" aria-label="Fermer l'inspecteur">&times;</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Modale Mes mots enregistrés -->
+    <div class="modal-backdrop hidden" id="vocabModal" role="dialog" aria-modal="true" aria-labelledby="vocabModalTitle">
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <h2 id="vocabModalTitle">Mes mots enregistrés</h2>
+            <p class="modal-sub">Cliquez sur un mot pour l'écouter ou révisez votre liste par niveau HSK.</p>
+          </div>
+          <button type="button" class="btn-icon-sm" id="closeVocabBtn" aria-label="Fermer">&times;</button>
+        </div>
+
+        <div class="modal-toolbar">
+          <div class="segmented" role="group" aria-label="Filtrer mes mots par niveau HSK">
+            <button type="button" class="seg-btn active" data-vocab-filter="all">Tous</button>
+            <button type="button" class="seg-btn" data-vocab-filter="1">HSK 1</button>
+            <button type="button" class="seg-btn" data-vocab-filter="2">HSK 2</button>
+            <button type="button" class="seg-btn" data-vocab-filter="3">HSK 3</button>
+          </div>
+          <div class="modal-actions-right">
+            <button type="button" class="btn-secondary-sm" id="exportVocabBtn">Exporter (.json)</button>
+            <button type="button" class="btn-danger-sm" id="clearVocabBtn">Tout effacer</button>
+          </div>
+        </div>
+
+        <div class="vocab-list" id="vocabList"></div>
+        <div class="vocab-empty hidden" id="vocabEmpty">
+          Aucun mot enregistré pour le moment. Cliquez sur un mot pendant la lecture puis sur « + Mes mots ».
+        </div>
+      </div>
+    </div>
+
+    <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="stories-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
